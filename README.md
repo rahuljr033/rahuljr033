@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./profile-card.svg" width="100%" alt="Rahul Singh profile card" />
+<img src="./profile-card.png" width="100%" alt="Rahul Singh profile card" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=420&lines=B.Tech+CSE+Student;AI%2FML+%2B+Cybersecurity;Learning+by+building" alt="Typing intro" />
 
